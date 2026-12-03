@@ -50,7 +50,7 @@ dev = [
     "faker ==40.69.0",
     "pytest ==9.2.0",
     "pytest-cov ==7.1.0",
-    "ty ==0.0.115",
+    "ty ==1.1.0",
 ]
 
 [project.urls]
