@@ -46,7 +46,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "coverage ==7.18.0",
+    "coverage ==7.18.1",
     "faker ==40.83.0",
     "pytest ==9.2.0",
     "pytest-cov ==7.1.0",
